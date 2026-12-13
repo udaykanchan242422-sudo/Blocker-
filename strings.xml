@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FocusGuard</string>
+    <string name="accessibility_service_label">FocusGuard Blocker Service</string>
+    <string name="accessibility_service_description">Blocks restricted apps, websites, YouTube Shorts, Instagram Reels, and locks the screen when your daily usage limit is reached.</string>
+</resources>
